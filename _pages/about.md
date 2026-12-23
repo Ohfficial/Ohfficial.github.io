@@ -7,7 +7,7 @@ subtitle: MS student @ Hanyang University AI. / dhaudwns0526@hanyang.ac.kr
 
 profile:
   align: right
-  image: myeongjun1.jpg
+  image: myeongjun_2.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Research on generative models and machine learning.</p>
@@ -36,7 +36,7 @@ latest_posts:
 
 I am a first-year M.S. student in the [Department of Artificial Intelligence](https://nextai.hanyang.ac.kr/en/)
 at [Hanyang University](https://www.hanyang.ac.kr/web/eng), advised by
-[Sungyoon Lee](https://sites.google.com/view/sungyoon-lee/home?authuser=0).
+[Sungyoon Lee](https://lrning.hanyang.ac.kr/index.html).
 
 My research interests lie at the intersection of **diffusion models**, **probabilistic inference**, and **reward alignment**. My broader goal is to improve the generalization of generative models and to deepen the fundamental understanding of deep learning.
 
